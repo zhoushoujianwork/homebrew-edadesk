@@ -2,8 +2,8 @@ cask "edadesk" do
   version "0.2.6"
   sha256 "5b6cba7eaa1d379fc8c4ca5c99ffe7bc154bbd50bc878b9e3436980f8c6c2be7"
 
-  url "https://devops-public-1251949819.cos.ap-shanghai.myqcloud.com/public/edadesk-#{version}/edadesk-#{version}-darwin-arm64.dmg",
-      verified: "devops-public-1251949819.cos.ap-shanghai.myqcloud.com/public/"
+  url "https://github.com/zhoushoujianwork/edadesk-release/releases/download/v#{version}/edadesk-#{version}-darwin-arm64.dmg",
+      verified: "github.com/zhoushoujianwork/edadesk-release/"
   name "EdaDesk"
   desc "AI workbench for the EasyEDA Pro PCB editor"
   homepage "https://eda.daboluo.cc/"
