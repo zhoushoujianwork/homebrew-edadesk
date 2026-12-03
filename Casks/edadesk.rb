@@ -32,4 +32,3 @@ cask "edadesk" do
     open System Settings > Privacy & Security and click "Open Anyway".
   EOS
 end
-
