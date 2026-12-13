@@ -1,6 +1,6 @@
 cask "edadesk" do
-  version "1.1.2"
-  sha256 "f90bfffa591cd92cdb7a879e08f5b9eb37a4f5146e19cade8027f53b9023f4c7"
+  version "1.1.3"
+  sha256 "d774c7e400590c187f8f1e242000772a8581a8a25987b70fdcd255a8f5a41fbc"
 
   url "https://github.com/zhoushoujianwork/edadesk-release/releases/download/v#{version}/edadesk-#{version}-darwin-arm64.dmg",
       verified: "github.com/zhoushoujianwork/edadesk-release/"
